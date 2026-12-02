@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Караоке HSK 1</title>
+<meta name="description" content="Песня «我爱我的家» на словах HSK 1: пой вместе, иероглифы загораются под голос.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Караоке HSK 1">
+<meta property="og:title" content="Караоке HSK 1 · 我爱我的家">
+<meta property="og:description" content="Песня «我爱我的家» на словах HSK 1: пой вместе, иероглифы загораются под голос.">
+<meta property="og:url" content="https://yaushevsa.github.io/karaoke-hsk1/">
+<meta property="og:image" content="https://yaushevsa.github.io/karaoke-hsk1/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500;700&family=Manrope:wght@500;600;700;800&family=Noto+Serif+SC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#f4b8a0,#3a2340);--bg2:light-dark(#df7b69,#6b2f45);--ink:light-dark(#3d2420,#fde9dc);--ink2:light-dark(#76463a,#e7c0b6);
+ --sky1:light-dark(#fdeee0,#2b1f3d);--sky2:light-dark(#f8c9aa,#9c4c59);--sun:light-dark(#fff6ea,#ffdcae);
+ --m1:light-dark(#efb196,#6b3b5c);--m2:light-dark(#dc8f74,#4f2b4c);--m3:light-dark(#c97a62,#3e2240);--water:light-dark(#b9d3c6,#4e5f78);
+ --t1:light-dark(#b5a560,#50455e);--t2:light-dark(#7e8547,#362c45);--g1:light-dark(#a9a35c,#3f3550);--g2:light-dark(#6f7a3e,#2a2238);--bird:light-dark(#6b3b33,#f8cdb8);
+ --acc:light-dark(#f2967a,#ff9a7d);--accInk:light-dark(#3d1810,#2a1420);--extra:light-dark(#b8202b,#ff8a92);
+ --o1:light-dark(#fff3e4,#f3d6c4);--o2:light-dark(#e46f55,#ff8a6b);--o3:light-dark(#5b3a2e,#1c1424);--o4:light-dark(#f0b04f,#f2b66b);
+ --lake:.55;--round:1;--pine:0;--soft:1;--sharp:0;--stars:light-dark(0,.85);--shadow:light-dark(rgba(110,40,25,.34),rgba(0,0,0,.5))}
+:root[data-style=lake]{
+ --bg:light-dark(#cfe0d6,#0f2230);--bg2:light-dark(#8fb5a8,#1d3d4a);--ink:light-dark(#1f3b36,#e8f2ee);--ink2:light-dark(#46655e,#abc7c0);
+ --sky1:light-dark(#f6f1e6,#0f1f2e);--sky2:light-dark(#d4e7df,#2c5566);--sun:light-dark(#fbe7d3,#f4efe0);
+ --m1:light-dark(#b7cfc8,#2a4a5a);--m2:light-dark(#8db3ab,#1f3a48);--m3:light-dark(#6f9a93,#183040);--water:light-dark(#a9d3cb,#3d6f7d);
+ --t1:light-dark(#5f8f7b,#24453f);--t2:light-dark(#2f5f50,#163029);--g1:light-dark(#7aa38a,#1f3a35);--g2:light-dark(#3f6b56,#132723);--bird:light-dark(#3d5a54,#cfe3de);
+ --acc:light-dark(#f09a7f,#f2a184);--accInk:light-dark(#3b1a12,#2a1209);--extra:light-dark(#b3212c,#ff8f96);
+ --o1:light-dark(#fffaf0,#e9e4d6);--o2:light-dark(#e8866a,#f2a184);--o3:light-dark(#2f4a43,#0b1816);--o4:light-dark(#f2c66d,#e8c27a);
+ --lake:1;--round:0;--pine:1;--soft:1;--sharp:0;--shadow:light-dark(rgba(30,70,60,.3),rgba(0,0,0,.55))}
+:root[data-style=peaks]{
+ --bg:light-dark(#f6c9a6,#1c2030);--bg2:light-dark(#d98a62,#3b3047);--ink:light-dark(#3a2418,#f5e9e0);--ink2:light-dark(#704b37,#d2bdb0);
+ --sky1:light-dark(#fdf0e2,#171c2b);--sky2:light-dark(#f6cfb0,#5a3d4f);--sun:light-dark(#fff3e3,#f7e4c8);
+ --m1:light-dark(#f0b48f,#4a3a4e);--m2:light-dark(#e09a6f,#5d4250);--m3:light-dark(#cf7d50,#7a4f4a);--water:light-dark(#bcd5cc,#3a4a5a);
+ --t1:light-dark(#3f5e4f,#1d2a2a);--t2:light-dark(#24423a,#121c1c);--g1:light-dark(#c99a5e,#3a3140);--g2:light-dark(#2f4a3f,#171f22);--bird:light-dark(#5a3424,#f1dccd);
+ --acc:light-dark(#a9c8b0,#b8d4bd);--accInk:light-dark(#1b3024,#14241a);--extra:light-dark(#b32029,#ff8a92);
+ --o1:light-dark(#fff5ea,#eadccf);--o2:light-dark(#d9744a,#e8895f);--o3:light-dark(#3a2a20,#10131a);--o4:light-dark(#88b29a,#9cc2a8);
+ --lake:0;--round:0;--pine:1;--soft:.7;--sharp:1;--shadow:light-dark(rgba(110,50,20,.32),rgba(0,0,0,.55))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scrollbar-color:var(--acc) transparent}
+body{margin:0;min-height:100vh;background:linear-gradient(172deg,var(--bg),var(--bg2));color:var(--ink);font:500 16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+::selection{background:var(--acc);color:var(--accInk)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.zh{font-family:"Noto Serif SC","Songti SC",serif}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+button{font:inherit;color:inherit;cursor:pointer}
+svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+/* шапка */
+.top{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;padding-block:22px 18px}
+h1{margin:0;font:900 clamp(30px,4.4vw,44px)/1.1 "Noto Serif SC",serif;letter-spacing:.02em}
+h1 span{display:block;font:700 16px/1.4 Comfortaa,sans-serif;letter-spacing:0;color:var(--ink2);margin-top:4px}
+.prefs{display:flex;flex-wrap:wrap;gap:8px}
+.seg{display:inline-flex;padding:4px;border-radius:999px;background:color-mix(in srgb,var(--sky1) 72%,transparent);box-shadow:0 6px 16px -10px var(--shadow)}
+.seg button{border:0;background:none;padding:8px 14px;min-height:40px;border-radius:999px;font-weight:700;font-size:14px;color:var(--ink2)}
+.seg button[aria-pressed=true]{background:var(--acc);color:var(--accInk)}
+.seg button:hover{color:var(--ink)}
+/* арка */
+.arch{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--sky1) 30%,var(--sky2));box-shadow:0 22px 40px -22px var(--shadow),0 2px 0 rgba(255,255,255,.25) inset}
+.land{position:relative;overflow:hidden}
+.land>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+/* сцена */
+.stage{border-radius:clamp(120px,24vw,280px) clamp(120px,24vw,280px) 30px 30px;max-width:980px;margin:0 auto}
+.sky{text-align:center;padding:clamp(54px,7vw,84px) 20px 8px}
+.big{display:flex;flex-wrap:wrap;justify-content:center;gap:0 .06em;font-weight:900;font-size:clamp(34px,6.2vw,66px);line-height:1.2;margin:0}
+.big ruby{ruby-position:over}
+.big rt{font:700 clamp(13px,1.6vw,18px) Manrope,sans-serif;color:var(--ink2);padding-bottom:4px}
+.w{border-radius:12px;padding:0 .05em;transition:background-color .15s,color .15s}
+.big .w.on{background:var(--acc);color:var(--accInk)}
+.big .w.on rt{color:var(--accInk)}
+.big .w.done{color:var(--o2)}
+.extra{color:var(--extra)}
+.big .w.extra{text-decoration:underline wavy var(--extra) 2px;text-underline-offset:10px}
+.ru{font-size:clamp(16px,2vw,20px);color:var(--ink2);margin-top:6px}
+.swap{animation:rise .5s cubic-bezier(.16,1,.3,1)}
+@keyframes rise{from{opacity:.25;transform:translateY(10px)}to{opacity:1;transform:none}}
+.cue{display:flex;align-items:center;gap:14px;max-width:420px;margin:14px auto 0;text-align:left}
+.cueNum{flex:none;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--sun);color:#3a2418;font:800 26px Manrope,sans-serif;box-shadow:0 0 0 8px color-mix(in srgb,var(--sun) 40%,transparent)}
+.cueMain{flex:1;font-weight:700;font-size:15px}
+.cueTrack{height:10px;border-radius:99px;background:color-mix(in srgb,var(--ink) 14%,transparent);margin-top:7px;overflow:hidden}
+.cueBar{height:100%;border-radius:99px;background:var(--acc)}
+.next{margin-top:10px;font-size:18px;color:var(--ink2);min-height:1.5em}
+.where{font:700 13px Comfortaa,sans-serif;color:var(--ink2);margin-top:2px}
+.stage .land{height:clamp(200px,24vw,260px);margin-top:-6px}
+.foot{background:var(--g2);margin-top:-1px;display:flex;justify-content:center;padding:2px 14px 18px}
+.pills{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:0 14px}
+.pill{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:11px 18px;min-height:44px;font-weight:800;font-size:15px;background:var(--sky1);color:var(--ink);box-shadow:0 8px 18px -10px rgba(0,0,0,.55)}
+.pill.main{background:var(--acc);color:var(--accInk);padding-inline:22px}
+.pill.round{width:44px;padding:0;justify-content:center}
+.nav{display:inline-flex;gap:8px;flex-wrap:nowrap}
+.pill:hover{transform:translateY(-1px)}
+.pill:active{transform:translateY(1px)}
+.pill:disabled{opacity:.5;cursor:default;transform:none}
+.opts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:18px auto 0;max-width:980px}
+.note{max-width:640px;margin:14px auto 0;text-align:center;font-size:14px;color:var(--ink)}
+/* карточки строк */
+main{padding-block:30px 56px}
+h2{font:700 clamp(22px,2.6vw,28px)/1.2 Comfortaa,sans-serif;margin:34px 0 16px;color:var(--ink)}
+.legend{font-size:15px;margin:0}
+.legend b{color:var(--extra);background:var(--sky1);border-radius:8px;padding:1px 6px}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.row{display:flex;flex-direction:column;border-radius:clamp(70px,9vw,120px) clamp(70px,9vw,120px) 18px 18px;cursor:pointer;text-align:center;transition:transform .2s cubic-bezier(.16,1,.3,1)}
+.row:hover{transform:translateY(-3px)}
+.row.cur{outline:3px solid var(--acc);outline-offset:4px}
+.num{width:34px;height:34px;border-radius:50%;margin:26px auto 10px;display:grid;place-items:center;font:800 14px Manrope,sans-serif;background:var(--sun);color:#3a2418}
+.hz{font-weight:900;font-size:21px;line-height:1.35;padding:0 14px}
+.hz,.py,.tr{text-wrap:balance}
+.cl{display:inline-block}
+.py{font-weight:700;font-size:14px;color:var(--ink2);padding:2px 14px 0}
+.tr{font-size:14px;line-height:1.4;padding:6px 16px 0;color:var(--ink)}
+.row .land{aspect-ratio:3/2;margin-top:auto}
+.row .foot{padding:0 10px 14px}
+.row .pill{padding:8px 16px;min-height:40px;font-size:14px;background:var(--o1);color:var(--o3)}
+.row .gap{height:12px}
+.words{margin-top:44px;padding:26px clamp(18px,3vw,34px);border-radius:28px;background:color-mix(in srgb,var(--sky1) 82%,transparent);box-shadow:0 18px 36px -24px var(--shadow)}
+.words h2{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.chip{border-radius:999px;padding:8px 16px;background:var(--sky1);box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 14%,transparent) inset}
+.chip b{color:var(--extra);font-size:20px;margin-right:6px}
+body.nopy .big rt,body.nopy .py{display:none}
+body.noru .ru,body.noru .tr{display:none}
+@media(max-width:980px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.hz{font-size:18px}}
+@media(max-width:560px){h1 span{font-size:14px}.seg button{padding:7px 11px}.top{gap:10px}.cards{grid-template-columns:minmax(0,1fr)}.row{border-radius:150px 150px 18px 18px}.hz{font-size:22px}.row .land{aspect-ratio:2/1}.stage .land{height:220px}.pill.wide{flex-basis:100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){.swap{animation:none}.w,.row,.pill{transition:none}}
+@media print{
+ @page{size:A4;margin:10mm}
+ body{background:#fff!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .prefs,.stage,.opts,.note,.row .foot,.legend{display:none!important}
+ .top{padding-block:0 4px}
+ main{padding-block:0}
+ h2{margin:14px 0 8px;font-size:18px}
+ .cards{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+ .row,.row.cur{break-inside:avoid;border-radius:70px 70px 12px 12px;box-shadow:none;outline:none}
+ main section{break-inside:avoid}
+ .num{margin:16px auto 6px;width:26px;height:26px;font-size:12px}
+ .hz{font-size:16px}.py,.tr{font-size:11px}
+ .words{break-inside:avoid;box-shadow:none;margin-top:16px;padding:12px 16px}
+}
+</style>
+
+<header class="wrap top">
+  <h1>我爱我的家<span>Караоке на словах HSK 1 · «Я люблю свой дом»</span></h1>
+  <div class="prefs">
+    <div class="seg" id="style" role="group" aria-label="Оформление"><button data-v="dawn">Рассвет</button><button data-v="lake">Озеро</button><button data-v="peaks">Горы</button></div>
+    <div class="seg" id="theme" role="group" aria-label="День или ночь"><button data-v="light">День</button><button data-v="dark">Ночь</button><button data-v="">Авто</button></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <section class="arch stage" aria-label="Сцена караоке">
+    <div class="sky">
+      <div id="lineBox">
+        <p class="big zh" id="big"></p>
+        <div class="ru" id="ru"></div>
+      </div>
+      <div class="cue" id="cue" hidden><span class="cueNum" id="cueNum">3</span><div class="cueMain"><span id="cueTxt">Приготовьтесь петь</span><div class="cueTrack"><div class="cueBar" id="cueBar"></div></div></div></div>
+      <div class="next zh" id="next"></div>
+      <div class="where" id="part"></div>
+    </div>
+    <div class="land" id="pic"></div>
+    <div class="foot">
+      <div class="pills">
+        <button class="pill main wide" id="bSong"></button>
+        <button class="pill" id="bAll"></button>
+        <span class="nav">
+          <button class="pill round" id="bPrev" aria-label="Предыдущая строка"></button>
+          <button class="pill round" id="bLine" aria-label="Повторить строку"></button>
+          <button class="pill round" id="bNext" aria-label="Следующая строка"></button>
+          <button class="pill round" id="bStop" aria-label="Стоп"></button>
+        </span>
+      </div>
+    </div>
+  </section>
+  <div class="opts">
+    <div class="seg" id="speed" role="group" aria-label="Скорость Сяосяо"><button data-v="0.7">Медленно</button><button data-v="1">Обычно</button></div>
+    <div class="seg" id="show" role="group" aria-label="Подсказки"><button data-v="py">Пиньинь</button><button data-v="ru">Перевод</button></div>
+  </div>
+  <p class="note" id="note"></p>
+</div>
+
+<main class="wrap">
+  <p class="legend">Нажмите на открытку — строка прозвучит голосом Сяосяо. <b class="zh">红字</b> красным — слова не из HSK 1.</p>
+  <div id="sheet"></div>
+  <section class="words" id="words"></section>
+</main>
+
+<script>
+{
+const LINES = [{"part": "一", "pic": "friends", "ru": "Мы все — хорошие друзья", "tokens": [{"hz": "我们", "py": "wǒmen", "extra": false, "t": 0.106}, {"hz": "都", "py": "dōu", "extra": false, "t": 0.526}, {"hz": "是", "py": "shì", "extra": false, "t": 0.736}, {"hz": "好", "py": "hǎo", "extra": false, "t": 0.947}, {"hz": "朋友", "py": "péngyou", "extra": false, "t": 1.157}], "audio": "audio/00.mp3"}, {"part": "一", "pic": "study", "ru": "Вместе пришли учить китайский", "tokens": [{"hz": "一起", "py": "yìqǐ", "extra": false, "t": 0.106}, {"hz": "来", "py": "lái", "extra": false, "t": 0.481}, {"hz": "学习", "py": "xuéxí", "extra": false, "t": 0.689}, {"hz": "汉语", "py": "Hànyǔ", "extra": false, "t": 1.078}], "audio": "audio/01.mp3"}, {"part": "一", "pic": "teacher", "ru": "Учитель скажет фразу — и мы скажем фразу", "tokens": [{"hz": "老师", "py": "lǎoshī", "extra": false, "t": 0.106}, {"hz": "说", "py": "shuō", "extra": false, "t": 0.508}, {"hz": "一", "py": "yí", "extra": false, "t": 0.744}, {"hz": "句", "py": "jù", "extra": true, "t": 0.911}, {"hz": "，", "py": "", "p": true, "t": 0.911}, {"hz": "我们", "py": "wǒmen", "extra": false, "t": 1.439}, {"hz": "说", "py": "shuō", "extra": false, "t": 1.647}, {"hz": "一", "py": "yí", "extra": false, "t": 1.883}, {"hz": "句", "py": "jù", "extra": true, "t": 2.036}], "audio": "audio/02.mp3"}, {"part": "一", "pic": "brush", "ru": "Иероглифы не очень трудные — мы все умеем писать", "tokens": [{"hz": "汉字", "py": "Hànzì", "extra": false, "t": 0.106}, {"hz": "不", "py": "bú", "extra": false, "t": 0.578}, {"hz": "太", "py": "tài", "extra": false, "t": 0.689}, {"hz": "难", "py": "nán", "extra": true, "t": 0.939}, {"hz": "，", "py": "", "p": true, "t": 0.939}, {"hz": "我们", "py": "wǒmen", "extra": false, "t": 1.55}, {"hz": "都", "py": "dōu", "extra": false, "t": 1.786}, {"hz": "会", "py": "huì", "extra": false, "t": 1.981}, {"hz": "写", "py": "xiě", "extra": false, "t": 2.189}], "audio": "audio/03.mp3"}, {"part": "припев", "pic": "house", "ru": "Я люблю свой дом", "tokens": [{"hz": "我", "py": "wǒ", "extra": false, "t": 0.106}, {"hz": "爱", "py": "ài", "extra": false, "t": 0.319}, {"hz": "我", "py": "wǒ", "extra": false, "t": 0.533}, {"hz": "的", "py": "de", "extra": false, "t": 0.747}, {"hz": "家", "py": "jiā", "extra": false, "t": 0.961}], "audio": "audio/04.mp3"}, {"part": "припев", "pic": "family", "ru": "Дома есть папа и мама", "tokens": [{"hz": "家", "py": "jiā", "extra": false, "t": 0.106}, {"hz": "里", "py": "lǐ", "extra": false, "t": 0.293}, {"hz": "有", "py": "yǒu", "extra": false, "t": 0.494}, {"hz": "爸爸", "py": "bàba", "extra": false, "t": 0.689}, {"hz": "妈妈", "py": "māma", "extra": false, "t": 1.022}], "audio": "audio/05.mp3"}, {"part": "припев", "pic": "pets", "ru": "Один котёнок и один щенок", "tokens": [{"hz": "一", "py": "yì", "extra": false, "t": 0.106}, {"hz": "只", "py": "zhī", "extra": true, "t": 0.3}, {"hz": "小", "py": "xiǎo", "extra": false, "t": 0.467}, {"hz": "猫", "py": "māo", "extra": false, "t": 0.731}, {"hz": "，", "py": "", "p": true, "t": 0.731}, {"hz": "一", "py": "yì", "extra": false, "t": 1.3}, {"hz": "只", "py": "zhī", "extra": true, "t": 1.453}, {"hz": "小", "py": "xiǎo", "extra": false, "t": 1.606}, {"hz": "狗", "py": "gǒu", "extra": false, "t": 1.911}], "audio": "audio/06.mp3"}, {"part": "припев", "pic": "heart", "ru": "Мы все их любим", "tokens": [{"hz": "我们", "py": "wǒmen", "extra": false, "t": 0.106}, {"hz": "都", "py": "dōu", "extra": false, "t": 0.397}, {"hz": "喜欢", "py": "xǐhuan", "extra": false, "t": 0.606}, {"hz": "它们", "py": "tāmen", "extra": true, "t": 0.994}], "audio": "audio/07.mp3"}, {"part": "二", "pic": "sun", "ru": "Сегодня хорошая погода: не холодно и не жарко", "tokens": [{"hz": "今天", "py": "jīntiān", "extra": false, "t": 0.106}, {"hz": "天气", "py": "tiānqì", "extra": false, "t": 0.536}, {"hz": "很", "py": "hěn", "extra": false, "t": 0.897}, {"hz": "好", "py": "hǎo", "extra": false, "t": 1.161}, {"hz": "，", "py": "", "p": true, "t": 1.161}, {"hz": "不", "py": "bù", "extra": false, "t": 1.772}, {"hz": "冷", "py": "lěng", "extra": false, "t": 1.939}, {"hz": "也", "py": "yě", "extra": false, "t": 2.133}, {"hz": "不", "py": "bú", "extra": false, "t": 2.286}, {"hz": "热", "py": "rè", "extra": false, "t": 2.467}], "audio": "audio/08.mp3"}, {"part": "二", "pic": "rain", "ru": "Завтра дождь — мы не пойдём в магазин", "tokens": [{"hz": "明天", "py": "míngtiān", "extra": false, "t": 0.106}, {"hz": "下雨", "py": "xiàyǔ", "extra": false, "t": 0.536}, {"hz": "，", "py": "", "p": true, "t": 0.536}, {"hz": "我们", "py": "wǒmen", "extra": false, "t": 1.356}, {"hz": "不", "py": "bú", "extra": false, "t": 1.606}, {"hz": "去", "py": "qù", "extra": false, "t": 1.744}, {"hz": "商店", "py": "shāngdiàn", "extra": false, "t": 1.925}], "audio": "audio/09.mp3"}, {"part": "二", "pic": "tea", "ru": "Мама готовит, папа пьёт чай", "tokens": [{"hz": "妈妈", "py": "māma", "extra": false, "t": 0.106}, {"hz": "做", "py": "zuò", "extra": false, "t": 0.481}, {"hz": "菜", "py": "cài", "extra": false, "t": 0.703}, {"hz": "，", "py": "", "p": true, "t": 0.703}, {"hz": "爸爸", "py": "bàba", "extra": false, "t": 1.342}, {"hz": "喝", "py": "hē", "extra": false, "t": 1.661}, {"hz": "茶", "py": "chá", "extra": false, "t": 1.974}], "audio": "audio/10.mp3"}, {"part": "二", "pic": "tv", "ru": "Я сижу на стуле и смотрю телевизор", "tokens": [{"hz": "我", "py": "wǒ", "extra": false, "t": 0.106}, {"hz": "坐", "py": "zuò", "extra": false, "t": 0.272}, {"hz": "在", "py": "zài", "extra": false, "t": 0.474}, {"hz": "椅子", "py": "yǐzi", "extra": false, "t": 0.689}, {"hz": "上", "py": "shang", "extra": false, "t": 1.022}, {"hz": "看", "py": "kàn", "extra": false, "t": 1.258}, {"hz": "电视", "py": "diànshì", "extra": false, "t": 1.453}], "audio": "audio/11.mp3"}, {"part": "конец", "pic": "wave", "ru": "До свидания, учитель! До свидания, одноклассники!", "tokens": [{"hz": "再见", "py": "zàijiàn", "extra": false, "t": 0.106}, {"hz": "，", "py": "", "p": true, "t": 0.106}, {"hz": "老师", "py": "lǎoshī", "extra": false, "t": 0.939}, {"hz": "！", "py": "", "p": true, "t": 0.939}, {"hz": "再见", "py": "zàijiàn", "extra": false, "t": 2.125}, {"hz": "，", "py": "", "p": true, "t": 2.125}, {"hz": "同学", "py": "tóngxué", "extra": false, "t": 2.917}, {"hz": "！", "py": "", "p": true, "t": 2.917}], "audio": "audio/12.mp3"}, {"part": "конец", "pic": "school", "ru": "Завтра мы снова придём в школу", "tokens": [{"hz": "明天", "py": "míngtiān", "extra": false, "t": 0.106}, {"hz": "我们", "py": "wǒmen", "extra": false, "t": 0.619}, {"hz": "再", "py": "zài", "extra": true, "t": 0.828}, {"hz": "来", "py": "lái", "extra": false, "t": 0.994}, {"hz": "学校", "py": "xuéxiào", "extra": false, "t": 1.147}], "audio": "audio/13.mp3"}, {"part": "конец", "pic": "house", "ru": "Я люблю свой дом", "tokens": [{"hz": "我", "py": "wǒ", "extra": false, "t": 0.106}, {"hz": "爱", "py": "ài", "extra": false, "t": 0.319}, {"hz": "我", "py": "wǒ", "extra": false, "t": 0.533}, {"hz": "的", "py": "de", "extra": false, "t": 0.747}, {"hz": "家", "py": "jiā", "extra": false, "t": 0.961}], "audio": "audio/14.mp3"}, {"part": "конец", "pic": "heart", "ru": "Я люблю учить китайский", "tokens": [{"hz": "我", "py": "wǒ", "extra": false, "t": 0.106}, {"hz": "爱", "py": "ài", "extra": false, "t": 0.272}, {"hz": "学", "py": "xué", "extra": false, "t": 0.494}, {"hz": "汉语", "py": "Hànyǔ", "extra": false, "t": 0.689}], "audio": "audio/15.mp3"}];
+const HAS_VOCAL = true;
+const SCHED = [{"i": 0, "s": 13.72, "e": 15.7, "t": [13.72, 14.34, 14.66, 15.0, 15.34]}, {"i": 1, "s": 16.38, "e": 18.38, "t": [16.38, 17.0, 17.3, 17.98]}, {"i": 2, "s": 19.34, "e": 22.68, "t": [19.34, 19.96, 20.38, 20.64, 21.0, 21.04, 21.98, 22.4, 22.68]}, {"i": 3, "s": 23.68, "e": 25.98, "t": [23.68, 24.02, 24.34, 24.68, 24.98, 25.04, 25.36, 25.66, 25.96]}, {"i": 4, "s": 26.34, "e": 28.66, "t": [26.34, 26.7, 27.38, 28.02, 28.66]}, {"i": 5, "s": 29.34, "e": 32.0, "t": [29.34, 30.0, 30.36, 30.7, 31.66]}, {"i": 6, "s": 34.7, "e": 38.72, "t": [34.7, 35.0, 35.62, 36.0, 36.56, 37.38, 37.68, 38.3, 38.7]}, {"i": 7, "s": 40.02, "e": 43.66, "t": [40.02, 41.34, 41.98, 42.66]}, {"i": 8, "s": 46.04, "e": 50.36, "t": [46.04, 46.68, 47.32, 47.66, 48.0, 48.72, 49.02, 49.36, 50.02, 50.34]}, {"i": 9, "s": 51.36, "e": 54.7, "t": [51.36, 51.96, 52.66, 52.68, 53.38, 53.98, 54.32]}, {"i": 10, "s": 56.02, "e": 59.98, "t": [56.02, 57.0, 57.34, 57.94, 58.7, 59.66, 59.98]}, {"i": 11, "s": 61.38, "e": 65.32, "t": [61.38, 62.32, 62.68, 63.0, 63.64, 64.0, 64.7]}, {"i": 4, "s": 66.38, "e": 68.64, "t": [66.38, 66.7, 67.34, 68.0, 68.64]}, {"i": 5, "s": 69.34, "e": 72.0, "t": [69.34, 70.0, 70.34, 70.68, 71.66]}, {"i": 6, "s": 74.72, "e": 78.7, "t": [74.72, 75.0, 75.64, 76.0, 76.56, 77.4, 77.66, 78.28, 78.68]}, {"i": 7, "s": 80.04, "e": 83.72, "t": [80.04, 81.34, 81.96, 82.66]}, {"i": 12, "s": 85.34, "e": 90.7, "t": [85.34, 86.4, 86.68, 87.62, 88.02, 89.0, 89.38, 90.24]}, {"i": 13, "s": 90.72, "e": 93.82, "t": [90.72, 92.04, 92.64, 92.94, 93.3]}, {"i": 14, "s": 94.12, "e": 96.02, "t": [94.12, 94.5, 95.36, 95.68, 96.0]}, {"i": 15, "s": 96.88, "e": 98.24, "t": [96.88, 97.2, 97.48, 97.86]}];
+const PARTS = {"一":"Куплет 1","припев":"Припев","二":"Куплет 2","конец":"Концовка"};
+const $ = id=>document.getElementById(id);
+const ruText = s=>esc(s).replace(/ —/g,' —');
+const esc = s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+const store = (k,v)=>{try{if(v===undefined)return localStorage.getItem('kar_'+k);localStorage.setItem('kar_'+k,v)}catch(e){return null}};
+
+// иконки
+const ICON={play:'<path d="M7 4.5v15l12-7.5z" fill="currentColor" stroke="none"/>',pause:'<path d="M8 5v14M16 5v14"/>',voice:'<path d="M4 9.5h4l5-4.5v14l-5-4.5H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>',
+ prev:'<path d="M15 5l-7 7 7 7"/>',next:'<path d="M9 5l7 7-7 7"/>',again:'<path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v5h5"/>',stop:'<rect x="6.5" y="6.5" width="11" height="11" rx="2"/>',ear:'<path d="M4 9.5h4l5-4.5v14l-5-4.5H4z"/>'};
+const ic=k=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${ICON[k]}</svg>`;
+
+// пейзаж: слои гор, озеро, деревья, холмы, птицы + предмет строки
+const rng=seed=>{let s=(seed*7919+13)%2147483647||7;return()=>(s=s*16807%2147483647)/2147483647};
+function ridge(r,y,amp,n,W){let d=`M0 200L0 ${y}`;const step=W/n;let py=y;for(let k=1;k<=n;k++){const x=k*step,ny=y-amp*(0.35+r()*0.65)*(k%2?1:.45);d+=`Q${(x-step/2).toFixed(0)} ${(Math.min(py,ny)-amp*.35).toFixed(0)} ${x.toFixed(0)} ${ny.toFixed(0)}`;py=ny}return d+`L${W} 200Z`}
+const tree=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><rect x="-1.2" y="-6" width="2.4" height="8" fill="var(--t2)"/><circle cy="-12" r="9" fill="var(--t1)"/><path d="M0 -21a9 9 0 0 1 0 18z" fill="var(--t2)" opacity=".55"/></g>`;
+const pine=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 -30L9 -4H-9Z" fill="var(--t1)"/><path d="M0 -30L9 -4H0Z" fill="var(--t2)"/><rect x="-1" y="-4" width="2" height="5" fill="var(--t2)"/></g>`;
+const SK='#f2c4a2', HAIR='#3b2a24';
+const fig=(x,h,c,wave)=>{const s=h/40;return `<g transform="translate(${x} 0) scale(${s})"><path d="M-9 0Q-10 -24 0 -26Q10 -24 9 0Z" fill="${c}"/><circle cy="-32" r="7.5" fill="${SK}"/><path d="M-7.5 -33a7.5 7.5 0 0 1 15 0q-7 -4 -15 0z" fill="${HAIR}"/>${wave?'<path d="M7 -20Q16 -26 17 -38" stroke="'+c+'" stroke-width="4.5" stroke-linecap="round" fill="none"/><circle cx="17" cy="-40" r="3.2" fill="'+SK+'"/>':''}</g>`};
+const shadow=w=>`<ellipse cx="0" cy="1" rx="${w}" ry="3.5" fill="#000" opacity=".16"/>`;
+const OBJ={
+ friends:()=>shadow(24)+fig(-11,40,'var(--o2)')+fig(11,40,'var(--o4)')+'<path d="M0 -50c-5 -6 -11 -1 0 7c11 -8 5 -13 0 -7z" fill="var(--o2)"/>',
+ study:()=>shadow(30)+'<path d="M-30 -4Q-15 -12 0 -6Q15 -12 30 -4L30 -26Q15 -34 0 -27Q-15 -34 -30 -26Z" fill="var(--o1)"/><path d="M0 -27V-6" stroke="var(--o3)" stroke-width="1.4" opacity=".5"/><path d="M-24 -22q10 -5 19 -1M-24 -17q10 -5 19 -1M5 -21q10 -5 19 1M5 -16q10 -5 19 1" stroke="var(--o2)" stroke-width="1.6" fill="none"/>',
+ teacher:()=>shadow(34)+'<path d="M-2 0L4 -14M26 0L20 -14" stroke="var(--o3)" stroke-width="2.5"/><rect x="-6" y="-48" width="36" height="34" rx="3" fill="var(--o3)"/><text x="12" y="-26" font-size="12" font-weight="900" text-anchor="middle" fill="var(--o1)" font-family="Noto Serif SC,serif">你好</text>'+fig(-20,40,'var(--o2)'),
+ brush:()=>shadow(28)+'<rect x="-26" y="-46" width="34" height="44" rx="2" fill="var(--o1)"/><text x="-9" y="-14" font-size="26" font-weight="900" text-anchor="middle" fill="var(--o3)" font-family="Noto Serif SC,serif">字</text><path d="M14 -2L26 -40" stroke="var(--o3)" stroke-width="4" stroke-linecap="round"/><path d="M14 -2l-3 7 7 -4z" fill="var(--o3)"/>',
+ house:()=>shadow(34)+'<rect x="-24" y="-30" width="48" height="30" fill="var(--o1)"/><path d="M-32 -28L0 -52L32 -28Z" fill="var(--o2)"/><path d="M0 -52L32 -28H0Z" fill="#000" opacity=".12"/><rect x="-6" y="-17" width="12" height="17" rx="5" fill="var(--o3)"/><rect x="-18" y="-22" width="8" height="8" fill="var(--o4)"/><rect x="10" y="-22" width="8" height="8" fill="var(--o4)"/>',
+ family:()=>shadow(34)+fig(-18,42,'var(--o2)')+fig(18,44,'var(--o4)')+fig(0,26,'var(--o1)'),
+ pets:()=>shadow(36)+'<g transform="translate(-16 0)"><ellipse cy="-9" rx="11" ry="9" fill="var(--o4)"/><circle cy="-22" r="8" fill="var(--o4)"/><path d="M-7 -26l1 -9 5 6M7 -26l-1 -9 -5 6" fill="var(--o4)"/><path d="M10 -6q10 -2 7 -14" stroke="var(--o4)" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="-3" cy="-23" r="1.2" fill="var(--o3)"/><circle cx="3" cy="-23" r="1.2" fill="var(--o3)"/></g><g transform="translate(18 0)"><ellipse cy="-9" rx="13" ry="9" fill="var(--o1)"/><circle cx="4" cy="-22" r="8.5" fill="var(--o1)"/><path d="M-2 -28q-6 2 -5 12l5 -4z" fill="var(--o3)"/><circle cx="2" cy="-23" r="1.2" fill="var(--o3)"/><circle cx="8" cy="-23" r="1.2" fill="var(--o3)"/><ellipse cx="6" cy="-18" rx="2.2" ry="1.6" fill="var(--o3)"/></g>',
+ heart:()=>shadow(8)+'<path d="M0 0Q-6 -20 0 -40" stroke="var(--o3)" stroke-width="1.4" fill="none"/><path d="M0 -42c-9 -11 -22 -2 0 16c22 -18 9 -27 0 -16z" transform="translate(0 -14)" fill="var(--o2)"/>',
+ sun:()=>'',
+ rain:()=>'',
+ tea:()=>shadow(32)+'<rect x="-30" y="-10" width="60" height="5" rx="2" fill="var(--o3)"/><path d="M-26 -5v5M26 -5v5" stroke="var(--o3)" stroke-width="3"/><path d="M-22 -10q0 -18 14 -18q14 0 14 18z" fill="var(--o2)"/><path d="M6 -18q8 -2 8 -10" stroke="var(--o2)" stroke-width="3" fill="none"/><path d="M-22 -16q-8 -2 -6 -9" stroke="var(--o2)" stroke-width="3" fill="none"/><rect x="-11" y="-32" width="8" height="4" rx="2" fill="var(--o3)"/><path d="M12 -10h14v-6q0 -4 -7 -4t-7 4z" fill="var(--o1)"/><path d="M16 -26q-3 -4 0 -8M21 -26q-3 -4 0 -8" stroke="var(--o1)" stroke-width="1.6" fill="none" opacity=".8"/>',
+ tv:()=>shadow(36)+'<path d="M-34 0v-20q0 -6 6 -6h10q6 0 6 6v20M-34 -10h22" stroke="none" fill="var(--o2)"/><rect x="-34" y="-12" width="22" height="8" fill="var(--o2)"/><rect x="4" y="-10" width="28" height="10" fill="var(--o3)"/><rect x="2" y="-36" width="32" height="24" rx="3" fill="var(--o3)"/><rect x="5" y="-33" width="26" height="18" rx="2" fill="var(--water)"/><path d="M5 -17l8 -8 6 5 5 -4 7 7z" fill="var(--t1)"/><path d="M12 -36l6 -7 6 7" stroke="var(--o3)" stroke-width="1.6" fill="none"/>',
+ wave:()=>shadow(18)+fig(0,44,'var(--o2)',true),
+ school:()=>shadow(40)+'<rect x="-36" y="-32" width="72" height="32" fill="var(--o1)"/><path d="M-42 -30L0 -46L42 -30Z" fill="var(--o2)"/><rect x="-6" y="-18" width="12" height="18" fill="var(--o3)"/>'+[-28,-18,12,22].map(x=>`<rect x="${x}" y="-25" width="6" height="7" fill="var(--o4)"/>`).join('')+'<path d="M0 -46V-64" stroke="var(--o3)" stroke-width="1.6"/><path d="M0 -64l12 4 -12 4z" fill="var(--o2)"/>'
+};
+let sid=0;
+// W — ширина сцены в единицах (высота всегда 200): 300 для открыток, 640 для широкой сцены
+function scene(pic,seed,W=300){
+  const r=rng(seed+3), c=W/2, sunR=pic==='sun'?30:17, sx=pic==='sun'?c+70:W*.15+r()*W*.7, top=W>300?34:4, sy=pic==='sun'?top+42:top+sunR+12+r()*10;
+  const birds=[0,1,2].map(()=>{const x=W*.12+r()*W*.76,y=top+10+r()*26,s=.7+r()*.6;return `<path transform="translate(${x.toFixed(0)} ${y.toFixed(0)}) scale(${s.toFixed(2)})" d="M-6 0q3 -4 6 0q3 -4 6 0" stroke="var(--bird)" stroke-width="1.6" fill="none" stroke-linecap="round"/>`}).join('');
+  const stars=Array.from({length:Math.round(W/45)},()=>`<circle cx="${(r()*W).toFixed(0)}" cy="${(r()*60).toFixed(0)}" r="${(0.6+r()*.9).toFixed(1)}" fill="var(--sun)"/>`).join('');
+  const nT=Math.round(W/44), nP=Math.round(W/32);
+  const rounds=Array.from({length:nT},(_,k)=>{const x=8+k*(W/nT)+r()*16;return Math.abs(x-c)<34?'':tree(x,150+r()*8,.8+r()*.6)}).join('');
+  const pines=Array.from({length:nP},(_,k)=>{const x=6+k*(W/nP)+r()*12;return Math.abs(x-c)<30?'':pine(x,150+r()*8,.7+r()*.7)}).join('');
+  const rain=pic==='rain'?`<g transform="translate(${c-150} 0)"><g fill="var(--o1)"><ellipse cx="150" cy="70" rx="46" ry="14"/><circle cx="132" cy="62" r="16"/><circle cx="160" cy="56" r="20"/></g><g stroke="var(--water)" stroke-width="2.4" stroke-linecap="round">${[118,134,150,166,182].map((x,k)=>`<path d="M${x} ${90+k%2*8}l-4 11"/>`).join('')}</g></g>`:'';
+  const obj=OBJ[pic]?OBJ[pic]():'';
+  const peak=c+(r()-.5)*W*.3;
+  return `<svg viewBox="0 0 ${W} 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+   <g style="opacity:var(--stars)">${stars}</g>
+   ${pic==='rain'?'':`<circle cx="${sx.toFixed(0)}" cy="${sy.toFixed(0)}" r="${sunR+9}" fill="var(--sun)" opacity=".3"/><circle cx="${sx.toFixed(0)}" cy="${sy.toFixed(0)}" r="${sunR}" fill="var(--sun)"/>`}
+   ${birds}${rain}
+   <path d="${ridge(r,104,36,Math.round(W/60),W)}" fill="var(--m1)"/>
+   <g style="opacity:var(--sharp)"><path d="M${peak-80} 200L${peak} 56L${peak+26} 90L${peak+40} 78L${peak+100} 200Z" fill="var(--m3)"/><path d="M${peak} 56L${peak+26} 90L${peak+12} 116L${peak} 200H${peak+100}L${peak+40} 78L${peak+26} 90Z" fill="#000" opacity=".1"/></g>
+   <path d="${ridge(r,126,30,Math.round(W/75),W)}" fill="var(--m2)" style="opacity:var(--soft)"/>
+   <rect x="0" y="134" width="${W}" height="20" fill="var(--water)" style="opacity:var(--lake)"/>
+   <path d="M${W*.1} 140h60M${W*.5} 144h70M${W*.3} 148h40" stroke="#fff" stroke-width="1.4" style="opacity:calc(var(--lake)*.4)"/>
+   <g style="opacity:var(--round)">${rounds}</g><g style="opacity:var(--pine)">${pines}</g>
+   <path d="M0 200L0 158Q${W*.2} 146 ${W*.4} 156T${W*.8} 152T${W} 156V200Z" fill="var(--g1)"/>
+   <path d="M0 200L0 182Q${W*.27} 172 ${c} 180T${W} 176V200Z" fill="var(--g2)"/>
+   <g transform="translate(${c} 162) scale(${W>300?1.7:1.5})">${obj}</g>
+  </svg>`;
+}
+
+// открытки строк
+let html='', last='';
+LINES.forEach((l,i)=>{
+  if(l.part!==last){ if(last) html+='</div></section>'; html+=`<section><h2>${esc(PARTS[l.part]||l.part)}</h2><div class="cards">`; last=l.part; }
+  // фраза разбивается только после запятой: каждая часть — неразрывный блок
+  let hz='<span class="cl">'; l.tokens.forEach(t=>{ hz+=t.extra?`<span class="extra">${esc(t.hz)}</span>`:esc(t.hz); if(t.p) hz+='</span><span class="cl">'; }); hz+='</span>';
+  const py=l.tokens.filter(t=>!t.p).map(t=>t.extra?`<span class="extra">${esc(t.py)}</span>`:esc(t.py)).join(' ');
+  html+=`<article class="arch row" data-i="${i}"><div class="num">${i+1}</div><div class="hz zh">${hz}</div><div class="py">${py}</div><div class="tr">${ruText(l.ru)}</div><div class="gap"></div><div class="land">${scene(l.pic,i+1)}</div><div class="foot"><button class="pill" data-i="${i}">${ic('ear')}Слушать</button></div></article>`;
+});
+$('sheet').innerHTML=html+'</div></section>';
+const EXTRA_RU={'句':'фраза','难':'трудный','只':'счётное слово для животных','它们':'они (о животных)','再':'снова'};
+const extra=[...new Set(LINES.flatMap(l=>l.tokens.filter(t=>t.extra).map(t=>t.hz)))];
+const used=new Set(LINES.flatMap(l=>l.tokens.filter(t=>!t.p&&!t.extra).map(t=>t.hz)));
+$('words').innerHTML=`<h2>Слова для связки</h2><p class="legend">В песне ${used.size} разных слов из HSK 1. Ещё ${extra.length} не из HSK 1, они нужны для смысла:</p><div class="chips">${extra.map(h=>`<span class="chip"><b class="zh">${esc(h)}</b>${esc(EXTRA_RU[h]||'')}</span>`).join('')}</div>`;
+
+// сцена
+let cur=-1, mode=null, rate=+(store('rate')||1);
+const audio=new Audio(); let vocal=null;
+const pills=$('pic').querySelector('.pills');
+function show(i){
+  const n=Math.max(0,Math.min(LINES.length-1,i)); const changed=n!==cur; cur=n; const l=LINES[cur];
+  if(changed){ $('pic').querySelector('svg')?.remove(); $('pic').insertAdjacentHTML('afterbegin',scene(l.pic,cur+1,$('pic').clientWidth<560?320:640));
+    const box=$('lineBox'); box.classList.remove('swap'); void box.offsetWidth; box.classList.add('swap'); }
+  $('part').textContent=`${PARTS[l.part]||l.part} · строка ${cur+1} из ${LINES.length}`;
+  $('big').innerHTML=l.tokens.map((t,k)=>t.p?`<span class="w" data-k="${k}">${esc(t.hz)}</span>`:`<ruby class="w${t.extra?' extra':''}" data-k="${k}">${esc(t.hz)}<rt>${esc(t.py)}</rt></ruby>`).join('');
+  $('ru').textContent=l.ru.replace(/ —/g,' —');
+  document.querySelectorAll('.row').forEach(r=>r.classList.toggle('cur',+r.dataset.i===cur));
+}
+function light(t){
+  const toks=LINES[cur].tokens; let on=-1;
+  toks.forEach((x,k)=>{ if(t>=x.t) on=k; });
+  $('big').querySelectorAll('.w').forEach((el,k)=>{el.classList.toggle('on',k===on);el.classList.toggle('done',k<on);});
+}
+const songLabel=()=>{ if(!vocal) return; const playing=!vocal.paused; $('bSong').innerHTML=playing?ic('pause')+'Пауза':ic('play')+(vocal.currentTime>0&&!vocal.ended?'Дальше петь':'Песня с голосом'); };
+function stopAll(){ mode=null; audio.pause(); if(vocal){ vocal.pause(); vocal.currentTime=0; } light(-1); $('cue').hidden=true; $('next').textContent=''; songLabel(); }
+function playLine(i,chain){
+  if(vocal){ vocal.pause(); songLabel(); }
+  $('cue').hidden=true; $('next').textContent='';
+  show(i); mode=chain?'all':'line'; audio.src=LINES[cur].audio; audio.playbackRate=rate;
+  audio.play().catch(()=>{$('note').textContent='Браузер не дал включить звук — нажмите ещё раз.'});
+}
+audio.ontimeupdate=()=>light(audio.currentTime);
+audio.onended=()=>{ light(99); if(mode==='all'&&cur<LINES.length-1) setTimeout(()=>{ if(mode==='all') playLine(cur+1,true); },600); };
+$('bAll').innerHTML=ic('voice')+'Сяосяо по строкам';
+$('bPrev').innerHTML=ic('prev'); $('bNext').innerHTML=ic('next'); $('bLine').innerHTML=ic('again'); $('bStop').innerHTML=ic('stop');
+$('bAll').onclick=()=>playLine(0,true);
+$('bLine').onclick=()=>playLine(cur,false);
+$('bPrev').onclick=()=>playLine(cur-1,false);
+$('bNext').onclick=()=>playLine(cur+1,false);
+$('bStop').onclick=stopAll;
+$('sheet').onclick=e=>{const r=e.target.closest('.row'); if(r){playLine(+r.dataset.i,false); window.scrollTo({top:0,behavior:'smooth'});}};
+if(HAS_VOCAL){
+  vocal=new Audio('song_vocal.mp3');
+  $('note').textContent='Песню поёт Eleven Music: в пении тоны плывут, произношение сверяйте по Сяосяо. Перед каждой строкой — отсчёт 3-2-1.';
+  // песня: подсветка по времени каждого иероглифа; в паузах — отсчёт 3-2-1 и убывающая полоска
+  let raf=0, shown=-1;
+  const lightAbs=(seg,t)=>{ let on=-1; seg.t.forEach((x,k)=>{ if(t>=x) on=k; }); $('big').querySelectorAll('.w').forEach((el,k)=>{el.classList.toggle('on',k===on);el.classList.toggle('done',k<on);}); };
+  const tick=()=>{
+    const t=vocal.currentTime; let a=-1; SCHED.forEach((x,k)=>{ if(t>=x.s) a=k; });
+    const nx=SCHED[a+1], act=SCHED[a];
+    if(act && t<=act.e+0.25){ if(shown!==a){ show(act.i); shown=a; } lightAbs(act,t); cue(null); }
+    else if(nx){ const k=a+1; if(shown!==k){ show(nx.i); shown=k; light(-1); }
+      const from=act?act.e:0, left=nx.s-t; if(nx.s-from<1.2) cue(null); else cue(left, Math.max(0,Math.min(1,left/(nx.s-from)))); }
+    else { light(99); cue(null); }
+    const n2=SCHED[(act&&t<=act.e+0.25)?a+1:a+2]; $('next').textContent=n2?'Дальше: '+LINES[n2.i].tokens.map(x=>x.hz).join(''):'';
+  };
+  const startTick=()=>{ clearInterval(raf); raf=setInterval(()=>{ if(vocal.paused) clearInterval(raf); else tick(); },60); };
+  function cue(left,frac){ const c=$('cue'); if(left==null){ c.hidden=true; return; } c.hidden=false;
+    $('cueBar').style.width=(frac*100).toFixed(1)+'%'; $('cueNum').textContent=left<=3?Math.ceil(left):'…';
+    $('cueTxt').textContent=left<=3?'Приготовьтесь петь':'Проигрыш, скоро вступать'; }
+  $('bSong').onclick=()=>{ audio.pause(); if(!vocal.paused){ vocal.pause(); return; }
+    if(mode!=='song'||vocal.ended){ vocal.currentTime=0; shown=-1; } mode='song'; vocal.play().catch(()=>{}); };
+  vocal.onplay=()=>{ startTick(); songLabel(); }; vocal.onpause=songLabel;
+  vocal.onended=()=>{ light(99); cue(null); $('next').textContent=''; songLabel(); };
+  songLabel();
+} else { $('bSong').disabled=true; $('bSong').innerHTML=ic('play')+'Песня с голосом — скоро'; }
+
+// настройки: оформление, день/ночь, скорость, подсказки (запоминаются)
+function seg(id,val,fn){ const b=$(id).querySelectorAll('button'); b.forEach(x=>{x.setAttribute('aria-pressed',x.dataset.v===val); x.onclick=()=>{b.forEach(y=>y.setAttribute('aria-pressed',y===x)); fn(x.dataset.v);};}); }
+const root=document.documentElement;
+const th=store('theme')||''; if(th) root.dataset.theme=th;
+seg('theme',th,v=>{ if(v) root.dataset.theme=v; else delete root.dataset.theme; store('theme',v); });
+let st=store('style'); if(!['dawn','lake','peaks'].includes(st)) st='dawn'; root.dataset.style=st;
+seg('style',st,v=>{ root.dataset.style=v; store('style',v); });
+seg('speed',String(rate),v=>{ rate=+v; audio.playbackRate=rate; store('rate',v); });
+const showSt={py:store('py')!=='0',ru:store('ru')!=='0'};
+$('show').querySelectorAll('button').forEach(b=>{ const k=b.dataset.v; b.setAttribute('aria-pressed',showSt[k]); document.body.classList.toggle('no'+k,!showSt[k]);
+  b.onclick=()=>{ showSt[k]=!showSt[k]; b.setAttribute('aria-pressed',showSt[k]); document.body.classList.toggle('no'+k,!showSt[k]); store(k,showSt[k]?'1':'0'); }; });
+show(0);
+}
+</script>
+
+<footer style="text-align:center;font:500 13px/1.6 Manrope,system-ui,sans-serif;opacity:.6;padding:24px 16px 32px">
+© 2026 Караоке HSK 1 · песня, текст и оформление — авторские, копирование без разрешения запрещено
+</footer>
+</html>
