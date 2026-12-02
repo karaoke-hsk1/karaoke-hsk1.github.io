@@ -126,6 +126,7 @@ h1 b{font-weight:900}
 .pill:disabled{opacity:.5;cursor:default;transform:none}
 .opts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:18px auto 0;max-width:980px}
 .note{max-width:640px;margin:14px auto 0;text-align:center;font-size:14px;color:var(--ink)}
+#netNote:empty{display:none}#netNote{font-weight:700}
 /* карточки строк */
 main{padding-block:30px 56px}
 h2{font:700 clamp(22px,2.6vw,28px)/1.2 Comfortaa,sans-serif;margin:34px 0 16px;color:var(--ink)}
@@ -214,6 +215,7 @@ body.noru .ru,body.noru .tr{display:none}
     <div class="seg" id="speed" role="group" aria-label="Скорость Сяосяо"><button data-v="0.7">Медленно</button><button data-v="1">Обычно</button></div>
     <div class="seg" id="show" role="group" aria-label="Подсказки"><button data-v="py">Пиньинь</button><button data-v="ru">Перевод</button></div>
   </div>
+  <p class="note" id="netNote" role="status"></p>
   <p class="note" id="note"></p>
 </div>
 
@@ -381,11 +383,11 @@ function playLine(i,chain){
   if(vocal){ vocal.pause(); songLabel(); }
   $('cue').hidden=true; $('next').textContent='';
   show(i); mode=chain?'all':'line'; audio.src=LINES[cur].audio; audio.playbackRate=rate;
-  audio.play().catch(()=>{$('note').textContent='Браузер не дал включить звук — нажмите ещё раз.'});
+  audio.play().catch(()=>{$('netNote').textContent='Браузер не дал включить звук — нажмите ещё раз.'});
 }
 let rafLine=0; const lineLoop=()=>{ if(audio.paused||audio.ended) return; light(smooth(audio)); rafLine=requestAnimationFrame(lineLoop); };
-audio.onplay=()=>{ cancelAnimationFrame(rafLine); rafLine=requestAnimationFrame(lineLoop); };
-const netErr=()=>{ $('note').textContent='Не удалось загрузить звук — проверьте интернет и нажмите ещё раз.'; mode=null; $('cue').hidden=true; songLabel(); };
+audio.onplay=()=>{ $('netNote').textContent=''; cancelAnimationFrame(rafLine); rafLine=requestAnimationFrame(lineLoop); };
+const netErr=()=>{ $('netNote').textContent='Не удалось загрузить звук — проверьте интернет и нажмите ещё раз.'; mode=null; audio.pause(); if(vocal) vocal.pause(); cancelAnimationFrame(raf); cancelAnimationFrame(rafLine); light(-1); $('cue').hidden=true; $('next').textContent=''; songLabel(); };
 audio.onerror=netErr;
 audio.onended=()=>{ light(99); if(mode==='all'&&cur<LINES.length-1) setTimeout(()=>{ if(mode==='all') playLine(cur+1,true); },600); };
 $('bAll').innerHTML=ic('voice')+'Сяосяо по строкам';
@@ -417,12 +419,13 @@ let raf=0, shown=-1;
     if($('cueNum').textContent!==num) $('cueNum').textContent=num;
     const txt=left<=3?'Приготовьтесь петь':'Проигрыш, скоро вступать'; if($('cueTxt').textContent!==txt) $('cueTxt').textContent=txt; }
   $('bSong').onclick=()=>{ if(!vocal) return; audio.pause(); if(!vocal.paused){ vocal.pause(); return; }
+    if(vocal.error) vocal.load();  /* после ошибки сети звук надо загрузить заново */
     if(vocal.ended) vocal.currentTime=0; shown=-1; mode='song'; /* «Дальше петь» — с паузы, а не с нуля */ vocal.play().catch(e=>{ if(e&&e.name!=='AbortError') netErr(); }); };
   var setVocal=()=>{
     vocal=null; shown=-1;
     if(S.vocal){
       vocal=new Audio(S.vocal); vocal.preload='none';
-      vocal.onplay=()=>{ startTick(); songLabel(); }; vocal.onpause=()=>{ songLabel(); $('cue').hidden=true; $('next').textContent=''; };  /* на паузе отсчёт не висит */
+      vocal.onplay=()=>{ $('netNote').textContent=''; startTick(); songLabel(); }; vocal.onpause=()=>{ songLabel(); $('cue').hidden=true; $('next').textContent=''; };  /* на паузе отсчёт не висит */
       vocal.onerror=netErr;
       vocal.onended=()=>{ light(99); cue(null); $('next').textContent=''; songLabel(); };
       $('bSong').disabled=false; songLabel();
@@ -440,7 +443,7 @@ $('songs').innerHTML=SONGS.map((s,k)=>{ const pic=(s.lines.find(l=>l.part==='п�
 function pickSong(k,scroll){
   k=Math.max(0,Math.min(SONGS.length-1,k));
   if(vocal){ vocal.pause(); } audio.pause(); mode=null; $('cue').hidden=true; $('next').textContent='';
-  S=SONGS[k]; LINES=S.lines; SCHED=S.sched; cur=-1;
+  S=SONGS[k]; LINES=S.lines; SCHED=S.sched; cur=-1; $('netNote').textContent='';
   document.querySelectorAll('.song').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.k===k));
   renderSheet(); setVocal(); show(0); rbw=innerWidth; reserveBox(); document.fonts&&document.fonts.ready.then(reserveBox);
   setTimeout(()=>LINES.forEach(l=>{ if(l.art){ const i=new Image(); i.src=l.art; } }),1200);  // картинки строк заранее — без задержки при смене
