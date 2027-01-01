@@ -83,12 +83,14 @@ h1 b{font-weight:900}
 .stage{border-radius:clamp(120px,24vw,280px) clamp(120px,24vw,280px) 30px 30px;max-width:980px;margin:0 auto}
 .sky{text-align:center;padding:clamp(54px,7vw,84px) 20px 8px}
 .big{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:0 .06em;font-weight:900;font-size:clamp(34px,6.2vw,66px);line-height:1.2;margin:0}
+/* спетое слово: темнее --o2, чтобы читалось на светлом небе (≥3:1); ночью прежний цвет */
+:root{--sung:light-dark(#bd4a35,var(--o2))}:root[data-style=lake]{--sung:light-dark(#bf553b,var(--o2))}:root[data-style=peaks]{--sung:light-dark(#b9522b,var(--o2))}
 .big ruby{ruby-position:over}
 .big .ph{display:inline-flex;flex-wrap:nowrap;gap:0 .06em;align-items:baseline}
 .big .ph:empty{display:none}
 .big rt{font:700 clamp(13px,1.6vw,18px) Manrope,sans-serif;color:var(--ink2);padding-bottom:4px}
 .w{border-radius:12px;padding:0 .05em;transition:background-color .25s ease,color .25s ease}
-.big .w{--fill:var(--o2);--base:currentColor;white-space:nowrap}  /* слово не рвётся внутри (星期/天, 05.12.2026) */
+.big .w{--fill:var(--sung);--base:currentColor;white-space:nowrap}  /* слово не рвётся внутри (星期/天, 05.12.2026) */
 .big .w .f{background:linear-gradient(90deg,var(--fill) calc(var(--p,0)*100%),var(--base) calc(var(--p,0)*100%));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .big .w.on{background:var(--acc);color:var(--accInk);--fill:var(--accInk);--base:color-mix(in srgb,var(--accInk) 42%,transparent)}
 .big .w.on rt{color:var(--accInk)}
@@ -175,7 +177,7 @@ body.noru .ru,body.noru .tr{display:none}
 </style>
 
 <header class="wrap top">
-  <h1><b class="zh" id="title"></b><span id="sub"></span></h1>
+  <h1><b class="zh" lang="zh-CN" id="title"></b><span id="sub"></span></h1>
   <div class="prefs">
     <div class="seg" id="style" role="group" aria-label="Оформление"><button data-v="dawn">Рассвет</button><button data-v="lake">Озеро</button><button data-v="peaks">Горы</button></div>
     <div class="seg" id="theme" role="group" aria-label="День или ночь"><button data-v="light">День</button><button data-v="dark">Ночь</button><button data-v="">Авто</button></div>
@@ -186,11 +188,11 @@ body.noru .ru,body.noru .tr{display:none}
   <div class="songs" id="songs"></div>
 </nav>
 
-<div class="wrap">
+<section class="wrap" aria-label="Плеер">
   <section class="arch stage" aria-label="Сцена караоке">
     <div class="sky">
       <div id="lineBox">
-        <p class="big zh" id="big"></p>
+        <p class="big zh" lang="zh-CN" id="big"></p>
         <div class="ru" id="ru"></div>
       </div>
       <div class="cue" id="cue" hidden><span class="cueNum" id="cueNum">3</span><div class="cueMain"><span id="cueTxt">Приготовьтесь петь</span><div class="cueTrack"><div class="cueBar" id="cueBar"></div></div></div></div>
@@ -217,10 +219,10 @@ body.noru .ru,body.noru .tr{display:none}
   </div>
   <p class="note" id="netNote" role="status"></p>
   <p class="note" id="note"></p>
-</div>
+</section>
 
 <main class="wrap">
-  <p class="legend">Нажмите на открытку — строку прочитают вслух. <b class="zh nwb">绿字</b> зелёным — новое в HSK 1 (2026), <b class="zh">红字</b> красным — слова вне HSK 1.</p>
+  <p class="legend">Нажмите на открытку — строку прочитают вслух. <b class="zh nwb" lang="zh-CN">绿字</b> зелёным — новое в HSK 1 (2026), <b class="zh" lang="zh-CN">红字</b> красным — слова вне HSK 1.</p>
   <div id="sheet"></div>
   <section class="words" id="words"></section>
 </main>
@@ -325,12 +327,12 @@ function renderSheet(){
     // фраза разбивается только после запятой: каждая часть — неразрывный блок
     let hz='<span class="cl">'; l.tokens.forEach(t=>{ hz+=t.extra?`<span class="extra">${esc(t.hz)}</span>`:t.nw?`<span class="nw">${esc(t.hz)}</span>`:esc(t.hz); if(t.p) hz+='</span><span class="cl">'; }); hz+='</span>';
     const py=l.tokens.filter(t=>!t.p).map(t=>t.extra?`<span class="extra">${esc(t.py)}</span>`:t.nw?`<span class="nw">${esc(t.py)}</span>`:esc(t.py)).join(' ');
-    html+=`<article class="arch row" data-i="${i}"><div class="num">${i+1}</div><div class="hz zh">${hz}</div><div class="py">${py}</div><div class="tr">${ruText(l.ru)}</div><div class="gap"></div><div class="land">${art(l.art)||scene(l.pic,i+1)}</div><div class="foot"><button class="pill" data-i="${i}">${ic('ear')}Слушать</button></div></article>`;
+    html+=`<article class="arch row" data-i="${i}"><div class="num">${i+1}</div><div class="hz zh" lang="zh-CN">${hz}</div><div class="py">${py}</div><div class="tr">${ruText(l.ru)}</div><div class="gap"></div><div class="land">${art(l.art)||scene(l.pic,i+1)}</div><div class="foot"><button class="pill" data-i="${i}" aria-label="Слушать строку ${i+1}">${ic('ear')}Слушать</button></div></article>`;
   });
   $('sheet').innerHTML=html+'</div></section>';
   const extra=[...new Set(LINES.flatMap(l=>l.tokens.filter(t=>t.extra).map(t=>t.hz)))];
   const n=usedOf(S).size, nws=Object.keys(S.nwRu||{});
-  $('words').innerHTML=`<h2>Слова песни</h2><p class="legend">В песне ${n} ${plural(n,'слово','слова','слов')} из HSK 1.${nws.length?` Из них ${nws.length} ${plural(nws.length,'новое','новых','новых')} — ${nws.length===1?'появилось':'появились'} в HSK 1 в 2026 году:`:''}</p>${nws.length?`<div class="chips">${nws.map(h=>`<span class="chip nwc"><b class="zh">${esc(h)}</b>${esc(S.nwRu[h])}</span>`).join('')}</div>`:''}${extra.length?`<p class="legend" style="margin-top:14px">Ещё ${extra.length} ${plural(extra.length,'слово','слова','слов')} вне HSK 1, они нужны для смысла:</p><div class="chips">${extra.map(h=>`<span class="chip"><b class="zh">${esc(h)}</b>${esc(S.extraRu[h]||'')}</span>`).join('')}</div>`:''}`;
+  $('words').innerHTML=`<h2>Слова песни</h2><p class="legend">В песне ${n} ${plural(n,'слово','слова','слов')} из HSK 1.${nws.length?` Из них ${nws.length} ${plural(nws.length,'новое','новых','новых')} — ${nws.length===1?'появилось':'появились'} в HSK 1 в 2026 году:`:''}</p>${nws.length?`<div class="chips">${nws.map(h=>`<span class="chip nwc"><b class="zh" lang="zh-CN">${esc(h)}</b>${esc(S.nwRu[h])}</span>`).join('')}</div>`:''}${extra.length?`<p class="legend" style="margin-top:14px">Ещё ${extra.length} ${plural(extra.length,'слово','слова','слов')} вне HSK 1, они нужны для смысла:</p><div class="chips">${extra.map(h=>`<span class="chip"><b class="zh" lang="zh-CN">${esc(h)}</b>${esc(S.extraRu[h]||'')}</span>`).join('')}</div>`:''}`;
   $('title').textContent=S.title; $('sub').textContent=`Караоке на словах HSK 1 · «${S.ru}»`;
   document.title=`${S.title} · Караоке HSK 1`;
 }
@@ -428,7 +430,7 @@ let raf=0, shown=-1;
     else if(nx){ const k=a+1; if(shown!==k){ show(nx.i); shown=k; light(-1); }
       const from=act?act.e:0, left=nx.s-t; if(nx.s-from<1.2) cue(null); else cue(left, Math.max(0,Math.min(1,left/(nx.s-from)))); }
     else { light(99); cue(null); }
-    const n2=SCHED[(act&&t<=act.e+0.25)?a+1:a+2], nt=n2?'Дальше: '+LINES[n2.i].tokens.map(x=>x.hz).join(''):''; if($('next').textContent!==nt) $('next').textContent=nt;
+    const n2=SCHED[(act&&t<=act.e+0.25)?a+1:a+2], nt=n2?'Дальше: '+LINES[n2.i].tokens.map(x=>x.hz).join(''):''; if($('next').textContent!==nt) $('next').innerHTML=esc(nt).replace(/^(Дальше: )(.+)$/,'$1<span lang="zh-CN">$2</span>');
   };
   window.__karaokeTick=()=>tick();  /* для записи рилсов (reel_site.py) */
   var startTick=()=>{ cancelAnimationFrame(raf); const loop=()=>{ if(!vocal||vocal.paused) return; tick(); raf=requestAnimationFrame(loop); }; raf=requestAnimationFrame(loop); };
@@ -448,7 +450,7 @@ let raf=0, shown=-1;
       vocal.onerror=netErr;
       vocal.onended=()=>{ light(99); cue(null); $('next').textContent=''; songLabel(); };
       $('bSong').disabled=false; songLabel();
-      $('note').textContent=(S.credit?S.credit+'. ':'')+'Песню поёт '+(S.credit?'ИИ':'Eleven Music')+': в пении тоны плывут, произношение сверяйте по чтению строк. Перед каждой строкой — отсчёт 3-2-1.';
+      $('note').textContent=(S.credit?S.credit+'. ':'')+'Песню поёт ИИ'+(S.credit?'':' (Eleven Music)')+': в пении тоны плывут, произношение сверяйте по чтению строк. Перед каждой строкой — отсчёт 3-2-1.';
     } else {
       $('bSong').disabled=true; $('bSong').innerHTML=ic('play')+'Песня с голосом — скоро';
       $('note').textContent='Эту песню пока читает диктор (ИИ) — с правильными тонами. Нажмите «Читать по строкам» и повторяйте.';
@@ -458,7 +460,7 @@ let raf=0, shown=-1;
 
 // выбор песни: карточки; выбор запоминается и попадает в адрес (#song=…), чтобы делиться
 $('songs').innerHTML=SONGS.map((s,k)=>{ const pic=(s.lines.find(l=>l.part==='припев')||s.lines[0]).pic;
-  return `<button class="arch song" data-k="${k}" aria-pressed="false"><span class="t zh">${esc(s.title)}</span><span class="r">${esc(s.ru)}</span><span class="m">${usedOf(s).size} ${plural(usedOf(s).size,'слово','слова','слов')} HSK 1 · ${s.vocal?'поёт певица':'читает диктор'}<br><span class="on">Сейчас</span></span><span class="land">${art(s.cover)||scene(pic,40+k*7)}</span></button>`; }).join('');
+  return `<button class="arch song" data-k="${k}" aria-pressed="false"><span class="t zh" lang="zh-CN">${esc(s.title)}</span><span class="r">${esc(s.ru)}</span><span class="m">${usedOf(s).size} ${plural(usedOf(s).size,'слово','слова','слов')} HSK 1 · ${s.vocal?'поёт ИИ':'читает ИИ'}<br><span class="on">Сейчас</span></span><span class="land">${art(s.cover)||scene(pic,40+k*7)}</span></button>`; }).join('');
 function pickSong(k,scroll){
   k=Math.max(0,Math.min(SONGS.length-1,k));
   if(vocal){ vocal.pause(); } audio.pause(); mode=null; $('cue').hidden=true; $('next').textContent='';
@@ -483,17 +485,20 @@ seg('speed',String(rate),v=>{ rate=+v; audio.playbackRate=rate; store('rate',v);
 const showSt={py:store('py')!=='0',ru:store('ru')!=='0'};
 $('show').querySelectorAll('button').forEach(b=>{ const k=b.dataset.v; b.setAttribute('aria-pressed',showSt[k]); document.body.classList.toggle('no'+k,!showSt[k]);
   b.onclick=()=>{ showSt[k]=!showSt[k]; b.setAttribute('aria-pressed',showSt[k]); document.body.classList.toggle('no'+k,!showSt[k]); store(k,showSt[k]?'1':'0'); }; });
-const want=(location.hash.match(/song=(\w+)/)||[])[1]||store('song');
-pickSong(Math.max(0,SONGS.findIndex(s=>s.id===want)),false);
+const hashSong=()=>(location.hash.match(/song=(\w+)/)||[])[1], songIdx=id=>Math.max(0,SONGS.findIndex(s=>s.id===id));
+pickSong(songIdx(hashSong()||store('song')),false);
+// ссылка на песню в уже открытой вкладке, «назад» и «вперёд»; адрес без #song — первая песня; та же песня не прерывается
+addEventListener('hashchange',()=>{ const k=songIdx(hashSong()); if(SONGS[k]!==S) pickSong(k,true); });
 }
 </script>
 
 <nav class="soc" aria-label="Мы в соцсетях" style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:28px 16px 0;font:600 14px/1 Manrope,system-ui,sans-serif">
 <a href="https://www.instagram.com/karaoke.hsk/" target="_blank" rel="noopener" style="color:#fff;background:linear-gradient(45deg,#f09433,#dc2743,#bc1888);padding:10px 16px;border-radius:99px;text-decoration:none">Instagram</a>
-<a href="https://www.youtube.com/@karaokehsk" target="_blank" rel="noopener" style="color:#fff;background:#ff0033;padding:10px 16px;border-radius:99px;text-decoration:none">YouTube</a>
-<a href="https://t.me/karaoke_hsk" target="_blank" rel="noopener" style="color:#fff;background:#229ed9;padding:10px 16px;border-radius:99px;text-decoration:none">Telegram</a>
+<a href="https://www.youtube.com/@karaokehsk" target="_blank" rel="noopener" style="color:#fff;background:#d6002b;padding:10px 16px;border-radius:99px;text-decoration:none">YouTube</a>
+<a href="https://t.me/karaoke_hsk" target="_blank" rel="noopener" style="color:#fff;background:#1672a3;padding:10px 16px;border-radius:99px;text-decoration:none">Telegram</a>
 </nav>
-<footer style="text-align:center;font:500 13px/1.6 Manrope,system-ui,sans-serif;opacity:.6;padding:16px 16px 32px">
+<footer style="text-align:center;font:500 13px/1.6 Manrope,system-ui,sans-serif;padding:16px 16px 32px">
+Поёт и читает ИИ, картинки тоже нарисовал ИИ · <a href="privacy.html" style="color:inherit">Какие данные собирает сайт</a><br>
 © 2026 Караоке HSK 1 · песня, текст и оформление — авторские, копирование без разрешения запрещено
 </footer>
 <script data-goatcounter="https://karaoke-hsk1.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

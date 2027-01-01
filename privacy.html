@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Какие данные мы собираем · Караоке HSK 1</title>
+<meta name="description" content="Что собирают сайт «Караоке HSK 1» и бот группы в Telegram, зачем, сколько хранят и как это удалить.">
+<link rel="icon" href="icon.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<script>
+// тот же выбор оформления и темы, что на главной
+try{for(const k of ["style","theme"]){const v=localStorage.getItem("kar_"+k);if(v)document.documentElement.setAttribute("data-"+k,v)}}catch(e){}
+</script>
+<style>
+:root{color-scheme:light dark;
+ --sky1:light-dark(#fdeee0,#1b2430);--sky2:light-dark(#f8c9aa,#3a475a);--ink:light-dark(#3d2420,#fde9dc);--link:light-dark(#8a2f1c,#ffb39c);--acc:light-dark(#f2967a,#ff9a7d);
+ --m1:light-dark(#efb196,#4a5668);--m2:light-dark(#dc8f74,#3a4556);--m3:light-dark(#c97a62,#2e3746)}
+:root[data-style=lake]{
+ --sky1:light-dark(#f6f1e6,#0f1f2e);--sky2:light-dark(#d4e7df,#1f4252);--ink:light-dark(#1f3b36,#e8f2ee);--link:light-dark(#853a24,#f5b59d);--acc:light-dark(#f09a7f,#f2a184);
+ --m1:light-dark(#b7cfc8,#2a4a5a);--m2:light-dark(#8db3ab,#1f3a48);--m3:light-dark(#6f9a93,#183040)}
+:root[data-style=peaks]{
+ --sky1:light-dark(#fdf0e2,#171c2b);--sky2:light-dark(#f6cfb0,#46324a);--ink:light-dark(#3a2418,#f5e9e0);--link:light-dark(#84390f,#f3b48f);--acc:light-dark(#8fb89a,#b8d4bd);
+ --m1:light-dark(#f0b48f,#4a3a4e);--m2:light-dark(#e09a6f,#5d4250);--m3:light-dark(#cf7d50,#7a4f4a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+html{background:var(--sky1);scrollbar-color:var(--acc) transparent;-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:linear-gradient(180deg,var(--sky1) 40%,var(--sky2));color:var(--ink);font:500 17px/1.65 Manrope,system-ui,sans-serif;overflow-wrap:break-word}
+main{flex:1;width:100%;max-width:720px;margin:0 auto;padding:clamp(18px,4vw,44px) max(20px,env(safe-area-inset-right)) 40px max(20px,env(safe-area-inset-left))}
+h1,h2{font-family:Comfortaa,Manrope,sans-serif;font-weight:700;text-wrap:balance}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.2;margin:clamp(14px,3vw,30px) 0 20px}
+h2{font-size:clamp(21px,3vw,25px);line-height:1.3;margin:44px 0 12px}
+p{margin:0 0 14px}
+b{font-weight:800}
+ul{margin:0;padding:0 0 0 20px}li{margin:0 0 12px;padding-left:4px}li::marker{color:var(--acc)}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+.back{margin:0}.back a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none}.back a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:4px}
+::selection{background:var(--acc);color:#2a1410}
+.hills{display:block;width:100%;height:clamp(70px,10vw,130px);flex:none}
+@media print{body{background:none}.hills,.back{display:none}}
+</style>
+</head><body>
+<main>
+<p class="back"><a href="./">← К песням</a></p>
+<h1>Какие данные мы собираем</h1>
+<p>Страница о сайте «Караоке HSK 1» и о боте <a href="https://t.me/karaoke_hsk_bot">@karaoke_hsk_bot</a>, который ведёт группу <a href="https://t.me/karaoke_hsk">«Караоке HSK — китайский»</a> в Telegram. Действует с 1 января 2027 года.</p>
+<p>Коротко: на сайте нет регистрации, оплаты и рекламы. Данные мы не продаём. Телефон и почту не спрашиваем. Имя бот видит в вашем профиле Telegram.</p>
+
+<h2>Сайт</h2>
+<ul>
+<li><b>В вашем браузере</b> остаются настройки: выбранная песня, оформление, скорость чтения, пиньинь и перевод. К нам они не попадают. Удалить их можно, очистив данные сайта в браузере.</li>
+<li><b>Счётчик посещений GoatCounter</b> показывает нам, сколько людей зашло, какие страницы открыли, с каких сайтов пришли, из каких стран, с каким браузером, языком и размером экрана. Cookies он не ставит и ваш IP-адрес не сохраняет. Подробнее — <a href="https://www.goatcounter.com/help/privacy">правила GoatCounter</a> (на английском).</li>
+<li><b>GitHub</b> хранит сайт и записывает IP-адреса посетителей для защиты от атак. Мы их не видим. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Правила GitHub</a> (на английском).</li>
+<li><b>Шрифты</b> загружаются с серверов Google, поэтому Google видит ваш IP-адрес. <a href="https://policies.google.com/privacy?hl=ru">Правила Google</a>.</li>
+</ul>
+
+<h2>Бот в Telegram</h2>
+<ul>
+<li><b>Вступление в группу:</b> номер вашего аккаунта, дата и число ваших сообщений. Новичков бот проверяет строже: так он ловит рекламу. Хранится, пока вы в группе.</li>
+<li><b>Вопросы в теме «Вопросы»:</b> текст и номер аккаунта. Ответ пишет ИИ — Claude американской компании Anthropic, ему передаются текст вопроса и номер аккаунта. В файлах бота вопрос хранится 30 дней, у Anthropic — по <a href="https://www.anthropic.com/legal/privacy">её правилам</a> (на английском). Не пишите в вопросах личное: группа открытая.</li>
+<li><b>Голосовые в игре «Спой строчку»:</b> программа на нашем компьютере сравнивает слова с песней и сразу стирает запись. В саму группу её отправили вы, там она остаётся, пока вы её не удалите.</li>
+<li><b>Игры:</b> ваше имя из Telegram, номер аккаунта, ответы и очки. Имя и очки видны всем в рейтинге недели. Ответы хранятся до двух дней, очки — 5 недель.</li>
+<li><b>Нарушения:</b> за мат и рекламу бот записывает номер аккаунта, имя и текст сообщения. Запись в журнале хранится до 5 недель, само предупреждение — пока работает группа.</li>
+</ul>
+
+<h2>Что сделано с помощью ИИ</h2>
+<p>Песни поёт ИИ, строки читает ИИ, картинки нарисовал ИИ. На вопросы в группе отвечает тоже ИИ, он может ошибаться.</p>
+
+<h2>Детям</h2>
+<p>Возраст мы не спрашиваем. Если вам нет 16 лет, пишите в группу и отправляйте голосовые только с разрешения родителей. Родители могут попросить удалить данные ребёнка.</p>
+
+<h2>Как узнать или удалить свои данные</h2>
+<ul>
+<li>Бот: напишите <a href="https://t.me/karaoke_hsk_bot">@karaoke_hsk_bot</a> в личные сообщения команду <b>/forget</b>. Он сразу удалит из своих файлов ваши вопросы, очки, дату вступления и число сообщений. Останутся предупреждения за нарушения, ответ в открытой сегодня игре и записи в журнале (до 5 недель). Напишете в группу снова — бот опять начнёт считать сообщения.</li>
+<li>Всё остальное, в том числе узнать, что о вас хранится, исправить или пожаловаться: напишите в Instagram <a href="https://www.instagram.com/karaoke.hsk/">@karaoke.hsk</a>.</li>
+</ul>
+
+<h2>О названии HSK</h2>
+<p>HSK здесь — только уровень слов. Мы не связаны с организаторами экзамена.</p>
+</main>
+<svg class="hills" viewBox="0 0 1200 130" preserveAspectRatio="none" aria-hidden="true"><path fill="var(--m1)" d="M0 70C170 10 330 18 500 62S860 96 1200 22V130H0Z"/><path fill="var(--m2)" d="M0 104C200 50 420 62 640 96S1010 84 1200 62V130H0Z"/><path fill="var(--m3)" d="M0 118C260 92 480 122 720 116S1060 98 1200 108V130H0Z"/></svg>
+</body></html>
